@@ -3,7 +3,8 @@
 Welcome to my **100 Python Practice Questions** repository! 🚀  
 This repository documents my daily coding journey where I solve **10 Python problems every day** to master Python fundamentals, problem-solving logic, and clean coding practices.
 
-📄 **Download / View Full Question Bank:** [Python 100 Questions (PDF)](./Python_100_Questions.pdf)
+📄 **Download / View Full Question Bank:** [Python 100 Questions (PDF)]([Python_100_Questions.pdf](https://github.com/user-attachments/files/36661701/Python_100_Questions.pdf)
+)
 
 ---
 
